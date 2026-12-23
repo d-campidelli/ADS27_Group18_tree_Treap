@@ -376,7 +376,7 @@ Two ideas of the original paper nevertheless remain relevant. The first is that 
 7. G. E. Blelloch and M. Reid-Miller, "Fast Set Operations Using Treaps", *Proc. 10th ACM SPAA*, 1998, pp. 16–26. [doi:10.1145/277651.277660](https://doi.org/10.1145/277651.277660)
 8. R. E. Tarjan, C. C. Levy and S. Timmel, "Zip Trees", 2019. [arXiv:1806.06726](https://arxiv.org/abs/1806.06726)
 9. The Go Authors, [`runtime/sema.go`](https://go.dev/src/runtime/sema.go) and [issue 35112](https://go.dev/issue/35112), "Scaling the Go page allocator", 2019. 
-10. The btcsuite developers, btcd, [`dbcache.go`](https://github.com/btcsuite/btcd/blob/master/database/ffldb/dbcache.go) and [`immutable.go`](https://github.com/btcsuite/btcd/blob/master/database/internal/treap/immutable.go). Accessed 22 December 2026.
+10. The btcsuite developers, btcd, [`dbcache.go`](https://github.com/btcsuite/btcd/blob/master/database/ffldb/dbcache.go) and [`immutable.go`](https://github.com/btcsuite/btcd/blob/master/database/internal/treap/immutable.go).
 11. [Boost.Intrusive documentation](https://www.boost.org/doc/libs/1_85_0/doc/html/intrusive/treap_set_multiset.html), version 1.85, "Intrusive treap based associative containers".
 12. [The Linux Kernel documentation](https://docs.kernel.org/core-api/rbtree.html), "Red-black Trees (rbtree) in Linux".
 13.  L. Devroye, "On Random Cartesian Trees", *Random Structures and Algorithms*, vol. 5, no. 2, 1994, pp. 305–327. [Author's copy](https://luc.devroye.org/Devroye-RandomCartesianTrees-1994.pdf)
