@@ -1,0 +1,10 @@
+Group Number: 18
+
+Group Members:
+Dante Campidelli 262990
+Silvia Ianni 260980
+Filippo Nassini 261959
+
+Algorithm: Treap
+
+GitHub repository: https://github.com/d-campidelli/ADS27_Group18_tree_Treap
